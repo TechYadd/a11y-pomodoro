@@ -4,6 +4,11 @@ A small, keyboard-first Pomodoro timer built with React + Vite.
 
 Designed to be simple for anyone to run, while still demonstrating accessibility best practices (focus management, aria-live announcements, and reduced-motion support).
 
+## What this is for
+
+- Students and developers who want a minimal Pomodoro timer that works well with keyboard-only navigation
+- A small portfolio project showing practical accessibility patterns in React
+
 ## Features
 
 - Focus / Break modes with configurable durations
